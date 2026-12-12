@@ -5,11 +5,11 @@ plugins {
 }
 
 android {
-    namespace = "com.munawar.jadwalproduksi"
+    namespace = "com.munawartamimi.jadwalproduksi"
     compileSdk = 35
 
     defaultConfig {
-        applicationId = "com.munawar.jadwalproduksi"
+        applicationId = "com.munawartamimi.jadwalproduksi"
         minSdk = 24
         targetSdk = 35
         versionCode = 1

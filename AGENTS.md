@@ -1,7 +1,7 @@
 # Aturan proyek untuk AI agent
 
 - Bahasa & UI: Kotlin + Jetpack Compose + Material 3. Jangan memakai XML layout atau AppCompat.
-- Package: `com.munawar.jadwalproduksi`. Kode di `app/src/main/java/com/munawar/jadwalproduksi/` (layar di `ui/`).
+- Package: `com.munawartamimi.jadwalproduksi`. Kode di `app/src/main/java/com/munawartamimi/jadwalproduksi/` (layar di `ui/`).
 - Versi terkunci (sudah terbukti build): AGP 8.7.3, Kotlin 2.0.21, Compose BOM 2024.12.01, Gradle 8.10.2. Jangan diubah tanpa alasan kuat.
 - Tambah dependency hanya di `app/build.gradle.kts` dengan versi yang pasti ada di Maven Central/Google.
 - Hindari kapt/ksp (Room, Hilt) kecuali benar-benar diperlukan; untuk data sederhana pakai SharedPreferences/DataStore.
